@@ -111,7 +111,7 @@ export default function HelpCenter() {
           <p className="text-gray-400 mb-8">Our support team is ready to assist you</p>
           
           <a 
-            href="https://wa.me/+2349161460898"
+            href="https://wa.me/+2348122658435"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 bg-gradient-to-r from-[#f97316] to-[#f43f5e] px-10 py-4 rounded-2xl font-semibold hover:scale-105 transition-all"

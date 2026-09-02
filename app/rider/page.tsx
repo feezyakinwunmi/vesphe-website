@@ -75,7 +75,7 @@ const steps = [
 
 export default function BecomeARider() {
 
-    const whatsappNumber = "+2349161460898"; // ← CHANGE THIS TO YOUR ADMIN'S WHATSAPP NUMBER (with country code, no + or spaces)
+    const whatsappNumber = "+2348122658435"; // ← CHANGE THIS TO YOUR ADMIN'S WHATSAPP NUMBER (with country code, no + or spaces)
 
 const prefilledMessage = encodeURIComponent(
     `Hello, I want to apply to become a Vesphe Rider.\n\n` +

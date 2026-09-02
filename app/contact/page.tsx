@@ -46,8 +46,8 @@ export default function ContactUs() {
                   </div>
                   <div>
                     <p className="font-medium text-lg">Call Us</p>
-                    <a href="tel:+2349161460898" className="text-gray-400 hover:text-white transition">
-                      +234 916 146 0898
+                    <a href="tel:+2348122658435" className="text-gray-400 hover:text-white transition">
+                      +234 812 265 8435
                     </a>
                   </div>
                 </div>
@@ -59,7 +59,7 @@ export default function ContactUs() {
                   <div>
                     <p className="font-medium text-lg">Email Us</p>
                     <a href="mailto:info.phantomire@gmail.com" className="text-gray-400 hover:text-white transition">
-                      support@vesphe.com
+                      contact.vesphe@gmail.com
                     </a>
                   </div>
                 </div>
@@ -99,7 +99,7 @@ export default function ContactUs() {
               </div>
               
               <a 
-                href="https://wa.me/+2349161460898"
+                href="https://wa.me/+2348122658435"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block w-full bg-[#25D366] hover:bg-[#20ba5a] text-white font-semibold py-4 rounded-2xl text-center transition-all"
