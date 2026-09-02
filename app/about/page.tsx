@@ -46,13 +46,11 @@ const team = [
     name: 'Akinwunmi Femi',
     role: 'C0-Founder & CTO',
     image: '/founder.jpeg',
-    bio: 'Technology entrepreneur focused on building practical solutions that improve everyday experiences.',
   },
   {
     name: 'Ogungbesan Covenant',
     role: 'Co-Founder & COO',
     image: '/founder2.jpeg',
-    bio: 'Focused on operations, growth and building the infrastructure behind the Vesphe experience.',
   },
 ];
 
@@ -385,9 +383,7 @@ export default function AboutUs() {
                   </div>
                 </div>
 
-                <p className="text-gray-400 leading-relaxed px-1">
-                  {member.bio}
-                </p>
+              
               </motion.div>
             ))}
 
