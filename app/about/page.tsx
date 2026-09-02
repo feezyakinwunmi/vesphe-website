@@ -104,7 +104,7 @@ export default function AboutUs() {
             className="text-gray-400 text-lg md:text-xl leading-relaxed max-w-2xl mx-auto"
           >
             Vesphe is building a smarter way to discover, order and enjoy
-            food — combining convenient delivery with personalized guidance
+            food — combining convenient delivery with personalized health guidance
             around the choices you make.
           </motion.p>
         </div>
