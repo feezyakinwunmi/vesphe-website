@@ -180,7 +180,7 @@ export default function AboutUs() {
 
               <div className="relative aspect-[4/5] rounded-[32px] overflow-hidden border border-white/10 bg-[#151515]">
                 <Image
-                  src="/phone.png"
+                  src="/phone.PNG"
                   alt="Vesphe"
                   fill
                   className="object-cover"

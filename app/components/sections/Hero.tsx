@@ -11,15 +11,15 @@ const heroSlides = [
     alt: 'Vesphe food delivery',
   },
   {
-    image: '/phone2.PNG',
+    image: '/phone2.png',
     alt: 'Vesphe personalized health guidance',
   },
   {
-    image: '/phone3.PNG',
+    image: '/phone3.png',
     alt: 'Vesphe food recommendations',
   },
   {
-    image: '/phone4.PNG',
+    image: '/phone4.png',
     alt: 'Vesphe order tracking',
   },
 ];
